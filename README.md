@@ -47,6 +47,7 @@ An AI-powered application that analyzes business compliance documents, identifie
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/nitin-sarathe
+- LinkedIn: https://www.linkedin.com/in/nitin-sarathe-502b2329a/
 
 ---
 
